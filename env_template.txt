@@ -1,0 +1,8 @@
+# Copy this file to .env and add your actual bot token
+# Get your token from @BotFather on Telegram
+
+BOT_TOKEN=your_bot_token_here
+
+# Example:
+# BOT_TOKEN=1234567890:ABCdefGHIjklMNOpqrsTUVwxyz
+
